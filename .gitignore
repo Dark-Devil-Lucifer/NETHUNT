@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Scan evidence and reports
+output/
+logs/
+*.log
+
+# Local vulnerability database
+database/*.db
+database/*.db-*
+database/*.sqlite
+database/*.sqlite3
+database/backups/
+
+# Downloaded intelligence feeds
+intelligence/feeds/
+database/feeds/
+feeds/
+nvdcve-*.json
+nvdcve-*.json.gz
+nvdcve-*.json.zip
+
+# Credentials and API keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*.zip
+*.tar.gz
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
